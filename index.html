@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soul Bodys — Elegância que abraça</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#categorias">Coleções</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </div>
+
+  <!-- ── NAV ── -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">SOUL <span>bodys</span></a>
+    <ul class="nav-links">
+      <li><a href="#categorias">Coleções</a></li>
+      <li><a href="#produtos">Produtos</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-icon" onclick="openCart()">
+        🛍
+        <span class="cart-badge" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="inicio">
+    <div class="hero-left">
+      <div class="hero-tag">Nova Coleção 2025</div>
+      <h1 class="hero-title">
+        Bodys que<br>
+        <em>abraçam sua</em><br>
+        essência
+      </h1>
+      <p class="hero-desc">
+        Peças que contam sua história. Cada body é desenhado para realçar
+        sua beleza e expressar quem você é — do dia à noite.
+      </p>
+      <div class="hero-btns">
+        <a href="#produtos" class="btn-primary">Ver Coleção</a>
+        <a href="#sobre" class="btn-outline">Nossa História</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-img-main">
+        <svg viewBox="0 0 200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M100 20 C60 20 30 60 30 110 C30 160 60 220 100 280 C140 220 170 160 170 110 C170 60 140 20 100 20Z"
+                stroke="white" stroke-width="1.5" fill="none"/>
+          <path d="M70 60 L70 160 C70 180 85 200 100 200 C115 200 130 180 130 160 L130 60"
+                stroke="white" stroke-width="1" fill="none"/>
+          <line x1="100" y1="20" x2="100" y2="200"
+                stroke="white" stroke-width="0.5" stroke-dasharray="4 4"/>
+        </svg>
+      </div>
+      <div class="hero-img-bottom">
+        <div class="hero-img-sm">
+          <svg viewBox="0 0 100 100" fill="none" width="50" style="opacity:.2">
+            <circle cx="50" cy="30" r="18" stroke="white" stroke-width="1.5"/>
+            <path d="M20 100 C20 70 35 55 50 55 C65 55 80 70 80 100"
+                  stroke="white" stroke-width="1.5" fill="none"/>
+          </svg>
+        </div>
+        <div class="hero-img-sm" style="background:#333">
+          <svg viewBox="0 0 100 60" fill="none" width="60" style="opacity:.2">
+            <path d="M10 10 L50 50 L90 10" stroke="white" stroke-width="1.5" fill="none"/>
+            <path d="M30 10 L50 30 L70 10" stroke="white" stroke-width="1" fill="none"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">Scroll</div>
+  </section>
+
+  <!-- ── MARQUEE ── -->
+  <div class="marquee-wrap">
+    <div class="marquee-inner">
+      <span class="marquee-item">Entrega Rápida</span>
+      <span class="marquee-item">Body Básico</span>
+      <span class="marquee-item">Body Alcinha</span>
+      <span class="marquee-item">Body Manga Longa</span>
+      <span class="marquee-item">Qualidade Premium</span>
+      <span class="marquee-item">Tamanhos P ao GG</span>
+      <span class="marquee-item">Frete Grátis acima de R$150</span>
+      <span class="marquee-item">Pagamento Parcelado</span>
+      <span class="marquee-item">Entrega Rápida</span>
+      <span class="marquee-item">Body Básico</span>
+      <span class="marquee-item">Body Alcinha</span>
+      <span class="marquee-item">Body Manga Longa</span>
+      <span class="marquee-item">Qualidade Premium</span>
+      <span class="marquee-item">Tamanhos P ao GG</span>
+      <span class="marquee-item">Frete Grátis acima de R$150</span>
+      <span class="marquee-item">Pagamento Parcelado</span>
+    </div>
+  </div>
+
+  <!-- ── CATEGORIES ── -->
+  <section class="categories" id="categorias">
+    <div class="categories-header reveal">
+      <div>
+        <div class="section-label">Explorar</div>
+        <h2 class="section-title">Nossas <em>Coleções</em></h2>
+      </div>
+      <a href="#produtos" class="view-all">Ver Tudo</a>
+    </div>
+
+    <div class="category-grid">
+      <div class="cat-card reveal reveal-delay-1" onclick="filterProducts('alca')">
+        <div class="cat-card-bg bg-bodys-alca"></div>
+        <div class="cat-pattern">
+          <svg viewBox="0 0 300 400" fill="none">
+            <path d="M150 40 C100 40 60 90 60 160 C60 240 100 340 150 400 C200 340 240 240 240 160 C240 90 200 40 150 40Z"
+                  stroke="white" stroke-width="1.5" fill="none"/>
+            <path d="M110 80 L110 240 C110 270 130 300 150 300 C170 300 190 270 190 240 L190 80"
+                  stroke="white" stroke-width="1" fill="none"/>
+            <line x1="150" y1="40" x2="150" y2="300"
+                  stroke="white" stroke-width="0.5" stroke-dasharray="5 5"/>
+          </svg>
+        </div>
+        <div class="cat-card-overlay"></div>
+        <div class="cat-card-info">
+          <div class="cat-card-sub">Categoria</div>
+          <div class="cat-card-name">Body Alcinha</div>
+          <div class="cat-card-count">12 modelos disponíveis</div>
+        </div>
+        <div class="cat-card-arrow">→</div>
+      </div>
+
+      <div class="cat-card reveal reveal-delay-2" onclick="filterProducts('sem-alca')">
+        <div class="cat-card-bg bg-bodys-sem-alca"></div>
+        <div class="cat-pattern">
+          <svg viewBox="0 0 200 300" fill="none">
+            <rect x="40" y="40" width="120" height="220" rx="10" stroke="white" stroke-width="1.5" fill="none"/>
+            <path d="M40 70 C60 55 140 55 160 70" stroke="white" stroke-width="1" fill="none"/>
+          </svg>
+        </div>
+        <div class="cat-card-overlay"></div>
+        <div class="cat-card-info">
+          <div class="cat-card-sub">Categoria</div>
+          <div class="cat-card-name">Sem Alça</div>
+          <div class="cat-card-count">8 modelos disponíveis</div>
+        </div>
+        <div class="cat-card-arrow">→</div>
+      </div>
+
+      <div class="cat-card reveal reveal-delay-3" onclick="filterProducts('manga')">
+        <div class="cat-card-bg bg-bodys-manga"></div>
+        <div class="cat-pattern">
+          <svg viewBox="0 0 200 300" fill="none">
+            <path d="M80 60 L60 100 L40 180 L60 180 L70 130 L70 260 L130 260 L130 130 L140 180 L160 180 L140 100 L120 60Z"
+                  stroke="white" stroke-width="1.5" fill="none"/>
+            <circle cx="100" cy="40" r="20" stroke="white" stroke-width="1.5" fill="none"/>
+          </svg>
+        </div>
+        <div class="cat-card-overlay"></div>
+        <div class="cat-card-info">
+          <div class="cat-card-sub">Categoria</div>
+          <div class="cat-card-name">Manga Longa</div>
+          <div class="cat-card-count">6 modelos disponíveis</div>
+        </div>
+        <div class="cat-card-arrow">→</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PRODUCTS ── -->
+  <section class="products" id="produtos">
+    <div class="products-header reveal">
+      <div>
+        <div class="section-label">Destaque</div>
+        <h2 class="section-title">Mais <em>Desejados</em></h2>
+      </div>
+      <div class="filter-tabs">
+        <button class="filter-tab active" onclick="setFilter(this, 'todos')">Todos</button>
+        <button class="filter-tab"        onclick="setFilter(this, 'alca')">Alcinha</button>
+        <button class="filter-tab"        onclick="setFilter(this, 'sem-alca')">Sem Alça</button>
+        <button class="filter-tab"        onclick="setFilter(this, 'manga')">Manga Longa</button>
+      </div>
+    </div>
+    <div class="product-grid" id="productGrid">
+      <!-- Rendered by main.js -->
+    </div>
+  </section>
+
+  <!-- ── STORY ── -->
+  <section class="story" id="sobre">
+    <div class="story-visual">
+      <div class="story-visual-inner">
+        <div class="story-stat-row">
+          <div>
+            <div class="story-visual-stat">500+</div>
+            <div class="story-visual-label">Clientes felizes</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div>
+            <div class="story-visual-stat">26+</div>
+            <div class="story-visual-label">Modelos únicos</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="story-content">
+      <div class="reveal">
+        <div class="section-label">Nossa História</div>
+        <h2 class="section-title">Feito com <em>amor</em><br>para você</h2>
+        <p class="story-body">
+          A Soul Bodys nasceu de uma paixão por moda feminina e pela crença de que toda mulher
+          merece peças que valorizem seu corpo e expressem sua personalidade. Cada body é escolhido
+          com cuidado para garantir qualidade, conforto e estilo.
+        </p>
+      </div>
+      <div class="story-features reveal reveal-delay-2">
+        <div class="story-feature">
+          <div class="feature-icon">✦</div>
+          <div class="feature-text">
+            <h4>Qualidade Premium</h4>
+            <p>Tecidos selecionados para máximo conforto e durabilidade</p>
+          </div>
+        </div>
+        <div class="story-feature">
+          <div class="feature-icon">♡</div>
+          <div class="feature-text">
+            <h4>Todos os Corpos</h4>
+            <p>Tamanhos P ao GG para celebrar toda mulher</p>
+          </div>
+        </div>
+        <div class="story-feature">
+          <div class="feature-icon">◈</div>
+          <div class="feature-text">
+            <h4>Entrega Rápida</h4>
+            <p>Envio para todo o Brasil com rastreamento</p>
+          </div>
+        </div>
+        <div class="story-feature">
+          <div class="feature-icon">◎</div>
+          <div class="feature-text">
+            <h4>Atendimento</h4>
+            <p>Suporte personalizado via WhatsApp e Instagram</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ── -->
+  <section class="testimonials">
+    <div class="reveal">
+      <div class="section-label">Depoimentos</div>
+      <h2 class="section-title">O que <em>dizem</em><br>nossas clientes</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="testimonial-quote">"</div>
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">
+          Simplesmente apaixonada! O body chegou rápido, embalagem linda
+          e o caimento é perfeito. Já pedi mais dois!
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">J</div>
+          <div class="author-info"><h4>Julia Mendes</h4><p>São Paulo, SP</p></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="testimonial-quote">"</div>
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">
+          A qualidade surpreendeu demais. Comprei o body de alcinha preto e uso em tudo —
+          no trabalho, no happy hour, em casa. Perfeito!
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">C</div>
+          <div class="author-info"><h4>Camila Rocha</h4><p>Belo Horizonte, MG</p></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-3">
+        <div class="testimonial-quote">"</div>
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">
+          Atendimento incrível! A moça me ajudou a escolher o tamanho certo
+          e o body ficou mara. Com certeza vou comprar mais.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">A</div>
+          <div class="author-info"><h4>Ana Lima</h4><p>Ribeirão Preto, SP</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── NEWSLETTER ── -->
+  <section class="newsletter" id="contato">
+    <div class="section-label">Fique por dentro</div>
+    <h2 class="section-title reveal">Novidades em<br><em>primeira mão</em></h2>
+    <p class="newsletter-desc reveal">
+      Receba lançamentos, promoções exclusivas e dicas de styling<br>
+      diretamente no seu e-mail.
+    </p>
+    <div class="newsletter-form reveal">
+      <input type="email" class="newsletter-input" placeholder="Seu melhor e-mail" id="emailInput" />
+      <button class="newsletter-btn" onclick="subscribeNewsletter()">Assinar</button>
+    </div>
+    <p class="newsletter-note reveal">
+      Ou nos siga no Instagram:
+      <a href="https://www.instagram.com/soul.bodys/" target="_blank">@soul.bodys</a>
+    </p>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">SOUL <span>bodys</span></a>
+        <p>Bodys que abraçam sua essência. Moda feminina com qualidade, estilo e personalidade para toda mulher.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/soul.bodys/" target="_blank" class="social-btn">📷</a>
+          <a href="https://wa.me/5516999999999" target="_blank" class="social-btn">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Categorias</h5>
+        <ul>
+          <li><a href="#" onclick="filterProducts('alca')">Body Alcinha</a></li>
+          <li><a href="#" onclick="filterProducts('sem-alca')">Body Sem Alça</a></li>
+          <li><a href="#" onclick="filterProducts('manga')">Manga Longa</a></li>
+          <li><a href="#" onclick="filterProducts('todos')">Todos os Modelos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Informações</h5>
+        <ul>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#">Tamanhos &amp; Medidas</a></li>
+          <li><a href="#">Política de Troca</a></li>
+          <li><a href="#">Frete &amp; Entrega</a></li>
+          <li><a href="#">Perguntas Frequentes</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contato</h5>
+        <ul>
+          <li><a href="https://www.instagram.com/soul.bodys/" target="_blank">@soul.bodys</a></li>
+          <li><a href="https://wa.me/5516999999999" target="_blank">WhatsApp</a></li>
+          <li><a href="mailto:contato@soulbodys.com.br">contato@soulbodys.com.br</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Soul Bodys. Todos os direitos reservados.</p>
+      <div class="payment-icons">
+        <span class="payment-icon">PIX</span>
+        <span class="payment-icon">CARTÃO</span>
+        <span class="payment-icon">BOLETO</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── CART DRAWER ── -->
+  <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Meu Carrinho</h3>
+      <button class="close-cart" onclick="closeCart()">✕</button>
+    </div>
+    <div class="cart-body" id="cartBody">
+      <div class="cart-empty">
+        <svg viewBox="0 0 100 100" fill="none">
+          <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M30 40 L40 60 L60 60 L70 40" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <path d="M35 40 L65 40" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <p class="cart-empty-title">Seu carrinho está vazio</p>
+        <p class="cart-empty-sub">Adicione produtos para continuar</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span class="cart-total-label">Total</span>
+        <span class="cart-total-value" id="cartTotal">R$ 0,00</span>
+      </div>
+      <button class="btn-primary btn-checkout" onclick="checkout()">Finalizar Pedido</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
